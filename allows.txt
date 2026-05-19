@@ -59,7 +59,7 @@ docker.io/appsmith/appsmith-ee
 docker.io/aquasec/*
 docker.io/arexadmin01/*
 docker.io/arey/*
-docker.io/argoproj/rollouts-demo
+docker.io/argoproj/*
 docker.io/arigaio/*
 docker.io/arizephoenix/phoenix
 docker.io/arm64v8/*
@@ -117,6 +117,7 @@ docker.io/chirpstack/*
 docker.io/chishin/nginx-proxy-manager-zh
 docker.io/chrishirsch/kuberhealthy-storage-check
 docker.io/chrislusf/seaweedfs
+docker.io/chromadb/chroma
 docker.io/chromedp/headless-shell
 docker.io/chrstnhntschl/gpu_burn
 docker.io/cimg/go
@@ -130,6 +131,7 @@ docker.io/cloudnativelabs/kube-router
 docker.io/cloudreve/cloudreve
 docker.io/codercom/code-server
 docker.io/codewisdom/*
+docker.io/codiumai/pr-agent
 docker.io/collabora/code
 docker.io/condaforge/miniforge3
 docker.io/conduktor/*
@@ -154,6 +156,7 @@ docker.io/daprio/*
 docker.io/darthsim/imgproxy
 docker.io/dataease/sqlbot
 docker.io/datastax/*
+docker.io/daytonaio/sandbox
 docker.io/dbeaver/cloudbeaver
 docker.io/debezium/*
 docker.io/deepflowce/*
@@ -197,6 +200,7 @@ docker.io/dustynv/*
 docker.io/dxflrs/*
 docker.io/e2bdev/code-interpreter
 docker.io/easytier/easytier
+docker.io/eceasy/cli-proxy-api
 docker.io/elastic/*
 docker.io/electronuserland/builder
 docker.io/elestio/neko
@@ -282,6 +286,7 @@ docker.io/graylog/graylog-datanode
 docker.io/greatsql/*
 docker.io/greenbone/*
 docker.io/greper/certd
+docker.io/greptime/*
 docker.io/guacamole/*
 docker.io/guiji2025/*
 docker.io/gztime/gzctf
@@ -653,6 +658,7 @@ docker.io/neilpang/acme.sh
 docker.io/neosmemo/memos
 docker.io/netbirdio/*
 docker.io/netbox-community/netbox
+docker.io/netboxcommunity/netbox
 docker.io/netdata/netdata
 docker.io/networkstatic/iperf3
 docker.io/neuvector/*
@@ -668,6 +674,7 @@ docker.io/nobodyiam/apollo-quick-start
 docker.io/nocobase/nocobase
 docker.io/nocodb/nocodb
 docker.io/nodered/node-red
+docker.io/nousresearch/hermes-agent
 docker.io/nriver/trilium-cn
 docker.io/nsqio/nsq
 docker.io/nvidia/*
@@ -893,6 +900,7 @@ docker.io/traefik/whoami
 docker.io/trafficserver/trafficserver
 docker.io/treeverse/lakefs
 docker.io/triliumnext/notes
+docker.io/triliumnext/trilium
 docker.io/trinodb/trino
 docker.io/trustpilot/beat-exporter
 docker.io/tryretool/backend
@@ -965,6 +973,8 @@ gcr.io/**
 ghcr.io/666ghj/bettafish
 ghcr.io/9001/copyparty-ac
 ghcr.io/aas-ee/open-web-search
+ghcr.io/abhigyanpatwari/gitnexus
+ghcr.io/abhigyanpatwari/gitnexus-web
 ghcr.io/actions/**
 ghcr.io/advplyr/audiobookshelf
 ghcr.io/ajnart/homarr
@@ -1043,7 +1053,7 @@ ghcr.io/graalvm/*
 ghcr.io/grafana-operator/*
 ghcr.io/grafana/*
 ghcr.io/hassio-addons/**
-ghcr.io/headlamp-k8s/headlamp
+ghcr.io/headlamp-k8s/**
 ghcr.io/helm/**
 ghcr.io/hkuds/lightrag
 ghcr.io/homarr-labs/homarr
@@ -1052,6 +1062,7 @@ ghcr.io/home-operations/*
 ghcr.io/huaweiclouddeveloper/**
 ghcr.io/huggingface/*
 ghcr.io/hwameistor/**
+ghcr.io/iflytek/**
 ghcr.io/imagegenius/immich
 ghcr.io/immich-app/**
 ghcr.io/imputnet/cobalt
@@ -1064,6 +1075,7 @@ ghcr.io/joernio/joern
 ghcr.io/k3d-io/**
 ghcr.io/k3s-io/**
 ghcr.io/k8snetworkplumbingwg/**
+ghcr.io/kagenti/**
 ghcr.io/karakeep-app/karakeep
 ghcr.io/kdoctor-io/**
 ghcr.io/kedacore/*
@@ -1113,6 +1125,7 @@ ghcr.io/open-webui/pipelines
 ghcr.io/opencidn/**
 ghcr.io/openclaw/openclaw
 ghcr.io/openfaas/**
+ghcr.io/openhands/openhands
 ghcr.io/openinsight-proj/**
 ghcr.io/openlistteam/openlist-git
 ghcr.io/ot-container-kit/**
@@ -1129,6 +1142,7 @@ ghcr.io/rails/**
 ghcr.io/rancher/**
 ghcr.io/rjmalagon/ollama-linux-amd-apu
 ghcr.io/seriousm4x/upsnap
+ghcr.io/shipwright-io/**
 ghcr.io/siderolabs/*
 ghcr.io/siemens/**
 ghcr.io/sillytavern/sillytavern
@@ -1144,6 +1158,7 @@ ghcr.io/suwayomi/tachidesk
 ghcr.io/systemed/tilemaker
 ghcr.io/szemeng76/lunatv
 ghcr.io/tangly1024/notionnext
+ghcr.io/telepresenceio/*
 ghcr.io/timeplus-io/**
 ghcr.io/tiryoh/ros2-desktop-vnc
 ghcr.io/toeverything/affine-graphql
@@ -1152,6 +1167,7 @@ ghcr.io/universaloj/**
 ghcr.io/vllm-project/guidellm
 ghcr.io/wg-easy/wg-easy
 ghcr.io/wzshiming/**
+ghcr.io/yeraze/meshmonitor
 ghcr.io/ylianst/meshcentral
 ghcr.io/zalando/**
 ghcr.io/zammad/zammad
